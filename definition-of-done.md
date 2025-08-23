@@ -3,7 +3,7 @@
  ✅ **Documentación técnica**
    - Se documentó la funcionalidad en la **Wiki del proyecto**, incluyendo:
      - Objetivo del software y nombre del mismo para el sistema de espacios compartidos.
-     - Maqueta.
+     - web con los componentes en angular
      - Documento IEEE830.
      - Historias De Usuarios.
      - Milestone.
