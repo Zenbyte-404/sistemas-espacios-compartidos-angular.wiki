@@ -1,3 +1,3 @@
-🖼️ Diagramas (casos de uso, arquitectura, ER, etc.)
+##🖼️ Diagramas (casos de uso, arquitectura, ER, etc.)
 
-Estructura del sistema de ramas
+##Estructura del sistema de ramas
