@@ -1,7 +1,7 @@
 # 📑 Navegación
 
-- [🏠 Home](Home)
-- [🎨 Diseño del sistema](Diseño-del-sistema)
-- [⚙️ Implementación](Implementación)
+- [🏠 Introducción(Home)
 - [👥 Participantes](Participantes)
 - [📋 Requerimientos](Requerimientos)
+- [🎨 Diseño del sistema](Diseño-del-sistema)
+- [⚙️ Implementación](Implementación)
