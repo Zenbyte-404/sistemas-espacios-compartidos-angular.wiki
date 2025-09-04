@@ -1,9 +1,14 @@
-🛠️ Tecnologías utilizadas
+# 🛠️ Tecnologías utilizadas
 
-Frontend (Angular)
+## Frontend (Angular)
+- **Framework:** Angular  
+- **Lenguaje:** TypeScript  
+- **Estilos:** Boostrap CSS / CSS3  
+- **Comunicación con backend:** HTTPClient (REST API)  
 
-Backend (si aplica)
+## Backend
 
-Base de datos
+## Base de datos 
 
-Funcionalidades implementadas
+## Funcionalidades implementadas
+- Registro e inicio de sesión de usuarios  
