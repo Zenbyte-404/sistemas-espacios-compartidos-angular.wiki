@@ -1,6 +1,6 @@
-🎃 Definition of Done ✅
+# 🎃 Definition of Done ✅
 
-#📋 Criterios de Definition of Done
+# 📋 Criterios de Definition of Done
 
 ## ✅ Funcionalidad implementada
 Se completó el funcionamiento del **navbar** con las secciones requeridas:  
