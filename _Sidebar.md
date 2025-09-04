@@ -1,6 +1,6 @@
 # 📑 Navegación
 
-- [🏠 Introducción (Home)
+- [🏠 Introducción] (Home)
 - [👥 Participantes](Participantes)
 - [📋 Requerimientos](Requerimientos)
 - [🎨 Diseño del sistema](Diseño-del-sistema)
