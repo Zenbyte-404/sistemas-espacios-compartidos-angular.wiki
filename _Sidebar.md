@@ -1,3 +1,7 @@
-        * [Página 1](Pagina-1)
-        * [Página 2](Pagina-2)
-        * [Página 3](Pagina-3)
+# 📑 Navegación
+
+- [🏠 Home](Home)
+- [🎨 Diseño del sistema](Diseño-del-sistema)
+- [⚙️ Implementación](Implementación)
+- [👥 Participantes](Participantes)
+- [📋 Requerimientos](Requerimientos)
