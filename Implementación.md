@@ -10,5 +10,5 @@
 
 ## Base de datos 
 
-## Funcionalidades implementadas
+# Funcionalidades implementadas
 - Registro e inicio de sesión de usuarios  
