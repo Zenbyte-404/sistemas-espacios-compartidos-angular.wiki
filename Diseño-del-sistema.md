@@ -1,4 +1,12 @@
 # 🎨 Diseño del Sistema
+---
+
+## 1. Filosofía de Diseño
+
+- A continuacin se presenta el diagrama de caso de uso del sistema
+[Diagrama en drive](https://docs.google.com/spreadsheets/d/1h6HJoq5UG-4iZMU-zLkxAL0M172grhN1/edit?usp=sharing&ouid=110045690415545960565&rtpof=true&sd=true)
+---
+
 
 El diseño del sistema de **Espacios Compartidos** sigue un enfoque **minimalista y funcional**, buscando claridad, facilidad de uso y una experiencia agradable para el usuario.
 
@@ -49,3 +57,5 @@ El diseño del sistema de **Espacios Compartidos** sigue un enfoque **minimalist
 ---
 
 > En conjunto, el diseño busca que el usuario se enfoque en la tarea principal: **gestionar y reservar espacios de manera rápida y eficiente**, sin distracciones innecesarias.
+
+
