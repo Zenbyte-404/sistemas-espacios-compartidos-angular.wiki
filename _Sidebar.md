@@ -30,11 +30,7 @@ Aquí encontrarás toda la información importante del proyecto, organizada para
 
 ---
 
-## 🖥️ Documentación Técnica
-Todo lo necesario para entender la arquitectura y el flujo de trabajo técnico.
-- [🌳 sistema de ramas](REQUERIMIENTOS_TECNICOS#sistema-de-ramas)  
-  Flujo de trabajo con Git y organización de ramas:
- 
+
 ---
 
 ## 🏃‍♂️ Sprints
