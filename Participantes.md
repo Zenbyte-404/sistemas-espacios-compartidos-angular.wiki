@@ -12,7 +12,6 @@ Actor / Perfil | Descripción | Ejemplos de acciones en el sistema
 -- | -- | --
 Usuario final | Persona que reserva un espacio compartido. | Crear una reserva, consultar disponibilidad, cancelar o modificar una reserva.
 Administrador | Encargado de gestionar los espacios y supervisar el sistema. | Alta/baja de espacios, aprobar reservas, generar reportes, administrar usuarios.
-Recepcionista / Soporte | Personal que brinda asistencia a los usuarios y gestiona reservas manuales. | Confirmar reservas, ayudar con incidencias, registrar nuevas solicitudes.
 Propietario / Dueño del espacio | Quien ofrece el espacio a ser gestionado. | Consultar estadísticas de uso, configurar precios o condiciones.
 
 
