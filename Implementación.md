@@ -3,12 +3,14 @@
 ## Frontend (Angular)
 - **Framework:** Angular  
 - **Lenguaje:** TypeScript  
-- **Estilos:** Boostrap CSS / CSS3  
-- **Comunicación con backend:** HTTPClient (REST API)  
+- **Estilos:** Bootstrap CSS / CSS3   
 
-## Backend
+## Backend (Django)
+- **Lenguaje:** Python  
+- **Framework:** Django  
+- **API:** Django REST Framework     
 
-## Base de datos 
+## Base de datos
+- **Motor:** PostgreSQL  
+- **Modelo:** Relacional con tablas para usuarios, espacios, reservas y roles  
 
-# Funcionalidades implementadas
-- Registro e inicio de sesión de usuarios  
