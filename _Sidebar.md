@@ -1,9 +1,20 @@
-# 📑 Navegación
-
-## - [🏠 Introducción](Home)
-## - [👥 Participantes](Participantes)
-## - [📋 Requerimientos](Requerimientos)
-## - [🎨 Diseño del sistema](Diseño-del-sistema)
-## - [⚙️ Implementación](Implementación)
-## - [✅ Validación y cierre](Validación-y-cierre)
-## - [🖥️ DOCUMENTACIÓN TÉCNICA](REQUERIMIENTOS TECNICAS)
+## 🏠 Navegación Principal
+- [🏠 Introducción](Home)
+- [👥 Participantes](Participantes)
+- [📋 Requerimientos](Requerimientos)
+- [🎨 Diseño del sistema](Diseño-del-sistema)
+- [⚙️ Implementación](Implementación)
+- [✅ Validación y cierre](Validación-y-cierre)
+- 🖥️ **Documentación Técnica**
+  - [🛠️ Stack Tecnológico](REQUERIMIENTOS_TECNICOS#stack-tecnologico)
+  - [📌 Especificación de Requerimientos](REQUERIMIENTOS_TECNICOS#especificacion-de-requerimientos)
+  - [🌳 Sistema de Ramas](REQUERIMIENTOS_TECNICOS#sistema-de-ramas)
+  - [📰 Ceremonias y Artefactos Scrum](REQUERIMIENTOS_TECNICOS#ceremonias-y-artefactos-scrum)
+  - [📐 Diagrama de Clases](REQUERIMIENTOS_TECNICOS#diagrama-de-clases)
+  - [✅ Definición de Done](REQUERIMIENTOS_TECNICOS#definicion-de-done)
+- 🏃‍♂️ **Sprints**
+  - [Sprint 1](#sprint-1)
+  - [Sprint 2](#sprint-2)
+  - [Sprint 3](#sprint-3)
+  - [Sprint 4](#sprint-4)
+  - [Sprint 5](#sprint-5)
