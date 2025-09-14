@@ -32,18 +32,9 @@ Aquí encontrarás toda la información importante del proyecto, organizada para
 
 ## 🖥️ Documentación Técnica
 Todo lo necesario para entender la arquitectura y el flujo de trabajo técnico.
-- [🌳 Sistema de Ramas](REQUERIMIENTOS_TECNICOS#sistema-de-ramas)  
+- [🌳 sistema de ramas](REQUERIMIENTOS_TECNICOS#sistema-de-ramas)  
   Flujo de trabajo con Git y organización de ramas:
-  - **main:** Rama de producción, contiene la versión estable del proyecto.  
-  - **develop:** Rama principal de desarrollo, aquí se integran nuevas funcionalidades.  
-  - **alfa:** Rama de pruebas iniciales y experimentación de nuevas funciones.  
-  - **release:** Versión candidata antes de pasar a producción, para revisión final y correcciones.
-- [📰 Ceremonias y Artefactos Scrum](REQUERIMIENTOS_TECNICOS#ceremonias-y-artefactos-scrum)  
-  Reuniones, roles, backlog y sprints.
-- [📐 Diagrama de Clases](REQUERIMIENTOS_TECNICOS#diagrama-de-clases)  
-  Representación de la estructura de clases y relaciones.
-- [✅ Definición de Done](REQUERIMIENTOS_TECNICOS#definicion-de-done)  
-  Criterios para considerar las tareas completas.
+ 
 ---
 
 ## 🏃‍♂️ Sprints
