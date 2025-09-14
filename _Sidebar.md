@@ -32,10 +32,6 @@ Aquí encontrarás toda la información importante del proyecto, organizada para
 
 ## 🖥️ Documentación Técnica
 Todo lo necesario para entender la arquitectura y el flujo de trabajo técnico.
-- [🛠️ Stack Tecnológico](registro de ceremonias #stack-tecnologico)  
-  Lenguajes, frameworks, librerías y herramientas usadas en el proyecto.
-- [📌 Especificación de Requerimientos](REQUERIMIENTOS_TECNICOS#especificacion-de-requerimientos)  
-  Requisitos detallados y cómo se implementan.
 - [🌳 Sistema de Ramas](REQUERIMIENTOS_TECNICOS#sistema-de-ramas)  
   Flujo de trabajo con Git y organización de ramas:
   - **main:** Rama de producción, contiene la versión estable del proyecto.  
