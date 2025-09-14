@@ -1,4 +1,4 @@
-## 📅 Daylys del Equipo
+## 📅 Dailys del Equipo
 
 Con el fin de garantizar el avance ordenado y la resolución de dudas técnicas, se realizaron **daylys semanales** en los siguientes días:
 
