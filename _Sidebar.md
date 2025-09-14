@@ -46,11 +46,6 @@ Bienvenido a la documentación completa del proyecto **Reservita**, la plataform
 
 ---
 
-## 📋 IEEE 830 y Product Backlog
-- [📋 IEEE 830 y Product Backlog](https://github.com/Zenbyte-404/sistemas-espacios-compartidos-angular/wiki/%F0%9F%93%8B-IEEE-830-y-Product-Backlog)  
-  Aquí se encuentran la **especificación de requerimientos según IEEE 830**, las **historias de usuario**, el **product backlog** y la planificación de funcionalidades priorizadas para el desarrollo.
-
----
 
 ## 🏃‍♂️ Sprints
 Planificación, seguimiento y resultados de cada iteración del proyecto:
