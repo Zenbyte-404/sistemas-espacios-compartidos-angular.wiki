@@ -29,6 +29,9 @@ Aquí encontrarás toda la información importante del proyecto, organizada para
   Criterios de prueba, validaciones y cierre de entregables.
 
 ---
+## ✅ IEEE830 Y PRODUCT BACKLOG 
+[📋 IEEE 830 y Product Backlog](https://github.com/Zenbyte-404/sistemas-espacios-compartidos-angular/wiki/%F0%9F%93%8B-IEEE-830-y-Product-Backlog)  
+  Criterios de prueba, validaciones y cierre de entregables.
 
 
 ---
