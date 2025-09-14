@@ -22,7 +22,7 @@ Bienvenido a la documentación completa del proyecto **Reservita**, la plataform
 
 ---
 
-## 📋 Requerimientos
+## 📋Documentación
 - [📋 Requerimientos](Requerimientos)  
   Descripción completa de los **requerimientos funcionales y no funcionales** del sistema, incluyendo detalles técnicos y criterios de aceptación.
 
