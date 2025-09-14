@@ -1,26 +1,29 @@
-# 🏢 Sistemas de Espacios Compartidos — Angular  
+# 🏢 Sistemas de Espacios Compartidos — Angular
 
 Bienvenido al repositorio **sistemas-espacios-compartidos-angular** 🎉  
-Este proyecto SERÁ desarrollado como parte de la **Tecnicatura en Desarrollo de Software**.
+Este proyecto se desarrolla como parte de la **Tecnicatura en Desarrollo de Software**.
 
 ---
 
 ## ✨ Objetivo del Proyecto  
 
----
-## 🔑 Necesidades
-- 📱 **Acceso rápido y sencillo al sistema desde cualquier dispositivo.**
-- 📅 **Visualización clara y actualizada de disponibilidad por día y hora.**
-- 📝 **Proceso de reserva fácil, con confirmación inmediata.**
-- ✏️ **Posibilidad de modificar o cancelar una reserva de forma simple.**
-- 👥 **Roles diferenciados (usuario común, administrador, supervisor).**
-- 🔐 **Validación segura de identidad al reservar o acceder a los espacios.**
-- 📜 **Política clara de uso y penalización por incumplimiento (opcional).**
+El objetivo principal del proyecto es **crear una plataforma digital que permita administrar y reservar espacios compartidos de manera eficiente y segura**, optimizando el uso de salas, laboratorios, aulas o cualquier espacio que varias personas necesiten utilizar en horarios específicos.  
 
-## ⚠️ Problemáticas
-- 🗂️ **Las reservas se realizan de forma manual (por planillas o mensajes), generando desorganización.**
-- ❌ **No hay control sobre cuántas personas pueden reservar un mismo espacio al mismo tiempo.**
-- ⏰ **Algunos usuarios no respetan los turnos asignados por falta de registro visible.**
-- 🆔 **No existe una validación de identidad al reservar, lo que permite que se reserven espacios sin control o con datos falsos.**
-- 🔔 **La falta de integración con notificaciones impide alertar a los usuarios sobre sus reservas, cancelaciones o cambios, generando ausencias o uso ineficiente de los espacios.**
+La plataforma busca reemplazar los métodos tradicionales de reserva (planillas, mensajes, llamadas) que suelen ser lentos, desorganizados y propensos a errores, ofreciendo una **experiencia moderna y confiable** tanto para usuarios como para administradores.
+
+---
+
+En resumen, el sistema **digitaliza la gestión de espacios compartidos**, haciendo su uso más eficiente, seguro y transparente.
+
+## 💻 Tecnologías y Herramientas  
+
+- Angular  
+- TypeScript  
+- HTML5 & CSS3  
+- djaango / postgre (para el backend,  y data base)  
+- Bootstrap / Tailwind CSS (para diseño responsive)  
+
+---
+
+
 
