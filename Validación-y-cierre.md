@@ -1,12 +1,12 @@
 
-# 🎃 Definition of Done ✅
+#  Definition of Done ✅
 
 # 📋 Criterios de Definition of Done
 
 ## ✅ Funcionalidad implementada
 Se completó el funcionamiento del **navbar** con las secciones requeridas:  
 - **HOME**  
-- **REGISTRO** e **INICIO DE SESIÓN** (formularios)  
+- **REGISTRO** e **INICIO DE SESIÓN** (formularios reactivos)  
 - **GESTIÓN DE DATOS**  
 - **DASHBOARD**  
 - **QUIÉNES SOMOS**
@@ -31,8 +31,6 @@ Se completó el funcionamiento del **navbar** con las secciones requeridas:
 
 ---
 
-## ✅ Deploy en entorno de prueba
-- La funcionalidad fue subida a **staging** y verificada correctamente por el equipo.  
 
 ---
 
