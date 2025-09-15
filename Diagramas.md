@@ -7,4 +7,4 @@ En esta sección se presentan los distintos Diagramas del proyecto.
 
 [Diagrama UML](https://drive.google.com/file/d/1_cUcTJXCgM4IIvoanAHLrvaWTIEE6GQs/view?usp=drive_link)
 
-[Diagrama ER](https://drive.google.com/file/d/1_cUcTJXCgM4IIvoanAHLrvaWTIEE6GQs/view?usp=drive_link)
+[Diagrama ER](https://drive.google.com/file/d/1NwQRSUAlwD1zomiy0PD75mOaj4z1zMHa/view?usp=sharing)
