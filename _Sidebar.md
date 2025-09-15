@@ -11,7 +11,7 @@ Bienvenido a la documentación completa del proyecto **Reservita**, la plataform
 ---
 
 ## 🏠 Introducción
-- [🏠 Introducción](Home)  
+- [🏠 Introducción](Introducción)  
   Resumen del proyecto, motivación, objetivos y alcance general. Ideal para entender el **propósito y valor de Reservita**.
 
 ---
