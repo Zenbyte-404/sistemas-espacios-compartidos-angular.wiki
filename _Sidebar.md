@@ -24,6 +24,7 @@ Bienvenido a la documentación completa del proyecto **Reservita**, la plataform
 
 ## 📋Documentación
 - [📋 IEEE830](Requerimientos)
+- [📋 ProducBacklog](Requerimientos)
 - [📈 Diagramas](Diagramas)    
   Descripción completa de los **requerimientos funcionales y no funcionales** del sistema, incluyendo detalles técnicos y criterios de aceptación.
 
